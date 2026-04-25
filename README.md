@@ -26,13 +26,13 @@ Designed as a fully automated personal assistant.
 - Google Calendar API
 - Telegram Bot API
 
-## ⚙️ How It Works
+## 🤖 Automation Flow
 
-1. Fetch calendar events
+1. Fetch today's calendar events
 2. Format schedule data
 3. Send to Claude API
-4. Receive optimization insights
-5. Send report via Telegram
+4. Generate insights
+5. Deliver report via Telegram
 
 ## 📊 Example AI Output
 
